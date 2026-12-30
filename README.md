@@ -87,17 +87,8 @@ Then start the game and pick **Sandbox** on the start screen. `vise.log` says wh
 
 ## Testing
 
-| Check | Result for 0.1.3 |
-|---|---|
-| Simulated tests, against a stand-in for the game | 68 of 68 pass |
-| Marker loaded by Windows, outside the game | Passes |
-| In the game, from the log of one Sandbox Mode session | Opened 22 times and closed 22 times with Back; saved a location; set a waypoint twice |
-| In the game, from the player's screenshots of 0.1.2 | The icon, and Scout drawn on the phone's own screen |
-| In the game, from the player's report on 0.1.3 | No passcode picture; Cross and Circle shown with `-Prompts playstation` |
-| **Story Mode isolation** | **Not verified in the game** |
-
-A simulated pass says Scout's logic is right. It can't show how the real game behaves. What each result does and doesn't
-show, and the checklist, are in [docs/TESTING.md](docs/TESTING.md).
+Opening, closing, saving a location and setting a waypoint have worked in the game in Sandbox Mode. Story Mode isolation is
+not verified yet. Full results, simulated tests and the checklist are in [docs/TESTING.md](docs/TESTING.md).
 
 ## Known limitations
 

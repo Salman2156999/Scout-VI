@@ -1,0 +1,34 @@
+# Made by build.ps1
+/build/
+/dist/
+/backups/
+__pycache__/
+*.pyc
+
+# Third-party programs (tools/get_luau.ps1 downloads them)
+/tools/luau/
+
+# This PC only: paths and local notes
+/runner-path.txt
+/MOD.md
+/docs/INVESTIGATION.md
+.env*
+.vscode/
+.idea/
+
+# Never: compiled plugins, archives, game files, saves, logs
+*.asi
+*.dll
+*.exe
+*.zip
+*.7z
+*.rpf
+*.log
+*.sav
+SARC*
+*.before-*
+.data/
+
+# Windows
+Thumbs.db
+desktop.ini

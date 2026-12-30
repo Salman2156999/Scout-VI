@@ -1,0 +1,82 @@
+{
+ "ANIMSCENE::_IS_CUTSCENE_PLAYING": {
+  "->b": 3
+ },
+ "CAMERA::IS_SCREEN_FADED_OUT": {
+  "->b": 3
+ },
+ "CLOCK::GET_CLOCK_HOURS": {
+  "->i32": 3
+ },
+ "CLOCK::GET_CLOCK_MINUTES": {
+  "->i32": 3
+ },
+ "DLC::GET_IS_LOADING_SCREEN_ACTIVE": {
+  "->b": 3
+ },
+ "ENTITY::DOES_ENTITY_EXIST": {
+  "h->b": 3
+ },
+ "ENTITY::GET_ENTITY_COORDS": {
+  "h,b->v3": 3
+ },
+ "ENTITY::GET_ENTITY_MODEL": {
+  "h->u32": 3,
+  "h->u64": 3
+ },
+ "ENTITY::IS_ENTITY_DEAD": {
+  "h->b": 3
+ },
+ "ENTITY::_GET_ENTITY_ATTACHED_TO_PED_LEFT_HAND": {
+  "h->h": 2
+ },
+ "ENTITY::_GET_ENTITY_ATTACHED_TO_PED_RIGHT_HAND": {
+  "h->h": 2
+ },
+ "GRAPHICS::_ALLOCATE_RENDER_TARGET": {
+  "i32,i32,i32,b->i32": 2
+ },
+ "GRAPHICS::_DEALLOCATE_RENDER_TARGET": {
+  "i32->": 2
+ },
+ "GRAPHICS::_UPDATE_RENDER_TARGET_ON_ENTITY": {
+  "h,i32,i32->i32": 2
+ },
+ "HUD::GET_DEFAULT_SCRIPT_RENDERTARGET_RENDER_ID": {
+  "->i32": 1
+ },
+ "HUD::SET_TEXT_RENDER_ID": {
+  "i32->": 1
+ },
+ "HUD::_GET_ENTITY_RENDER_TARGET_ID": {
+  "h,i32->i32": 2
+ },
+ "HUD::_SET_NEW_WAYPOINT_AT_COORD": {
+  "f32,f32,f32,i32->": 3
+ },
+ "MAP::IS_WAYPOINT_ACTIVE": {
+  "->b": 3
+ },
+ "MAP::_GET_WAYPOINT_COORDS": {
+  "->v3": 3
+ },
+ "MISC::_GET_PAUSE_STATE_FLAGS": {
+  "->b": 2
+ },
+ "MOBILE::_GET_MOBILE_PHONE_MODEL_FOR_PED": {
+  "h->u32": 2
+ },
+ "PAD::DISABLE_CONTROL_ACTION": {
+  "i32,u32,b->": 3
+ },
+ "PLAYER::IS_PLAYER_BEING_ARRESTED": {
+  "h,b->b": 2,
+  "i32,b->b": 1
+ },
+ "PLAYER::PLAYER_PED_ID": {
+  "->h": 3
+ },
+ "STREAMING::IS_PLAYER_SWITCH_IN_PROGRESS": {
+  "->b": 3
+ }
+}

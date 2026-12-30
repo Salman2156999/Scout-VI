@@ -11,7 +11,7 @@ First playable in-game build.
 - Scout closed by itself soon after opening. The game goes on reporting the phone's old display number after the change,
   and Scout took that for a lost display. In the next game session it was opened 22 times and never closed by itself.
 - The phone kept showing its passcode picture in the first game test. The likely cause is the point above together with
-  the next one. That the picture is gone still needs an explicit check on screen.
+  the next one. The player confirmed that it stayed away in 0.1.3.
 - The phone's own display is now put back on closing even when the game reports the old number, unless a call or another display has taken over.
 - Cross and Circle on a DualSense that is reported as another kind of pad: by its name, or with `install.ps1 -Prompts playstation`.
 - Space and Ctrl, the phone's own keys, count as the keyboard and are shown as such.

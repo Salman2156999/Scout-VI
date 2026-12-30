@@ -22,8 +22,8 @@ A simulated pass is never reported as an in-game result. When a step below is do
 | Stays open until the player closes it | **No**, it closed by itself | Yes, 22 of 22 times | Log |
 | Save Location | Yes | Yes, once | Log |
 | Set Waypoint | Not tried | Accepted, twice | Log. Whether the map's route was right is not recorded |
-| Passcode picture appears while using Scout | **Yes, a fault** | Not recorded | Player's report and screenshot (0.1.2) |
-| Cross and Circle on the DualSense | **No**, A and B | Setting on, result not recorded | Player's report (0.1.2). VISE calls the pad `generic` |
+| Passcode picture appears while using Scout | **Yes, a fault** | No, it stayed away | Player's report (both), screenshot (0.1.2) |
+| Cross and Circle on the DualSense | **No**, A and B | Yes, with `-Prompts playstation` | Player's report. VISE calls the pad `generic`, so the setting is needed |
 
 The project's owner describes 0.1.3 as working. "Not recorded" means that nobody has written down that exact point yet.
 

@@ -93,6 +93,7 @@ Then start the game and pick **Sandbox** on the start screen. `vise.log` says wh
 | Marker loaded by Windows, outside the game | Passes |
 | In the game, from the log of one Sandbox Mode session | Opened 22 times and closed 22 times with Back; saved a location; set a waypoint twice |
 | In the game, from the player's screenshots of 0.1.2 | The icon, and Scout drawn on the phone's own screen |
+| In the game, from the player's report on 0.1.3 | No passcode picture; Cross and Circle shown with `-Prompts playstation` |
 | **Story Mode isolation** | **Not verified in the game** |
 
 A simulated pass says Scout's logic is right. It can't show how the real game behaves. What each result does and doesn't

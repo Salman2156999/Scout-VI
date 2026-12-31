@@ -1,0 +1,54 @@
+SCOUT 0.2.0 BETA 1
+Save places from the in-game phone in GTA VI. By SallyDev.
+
+This is a beta. It has been played on one PC. Offline only, and only in a Sandbox Mode session.
+
+YOU NEED
+  GTA VI, Xbox Series build 1.0.2.1, offline
+  VISE 0.9.10. It has not been played on VISE 1.x yet: if you try it there, please say how it went
+  ViceHook 0.32.0 or newer, with Sandbox Mode
+None of these is in this ZIP. COMPATIBILITY.md says what else is known.
+
+INSTALL
+  1. Close the game.
+  2. Open the folder "copy into the runner". It holds two folders, "scripts" and "mods".
+  3. Copy both into your runner's folder: the one that already has "scripts" and "mods" in it.
+     If Windows asks, the only files it may replace are an older Scout's.
+  4. Start the game, pick SANDBOX on the start screen, and open the phone.
+Leave ScoutSandbox.asi unticked for the story in Sandbox Mode's own settings.
+
+BUTTONS
+  D-pad moves, Cross or A chooses, Circle or B goes back, Square or X erases when renaming.
+  Keyboard: arrows, Enter or Space, Backspace or Ctrl.
+  If a DualSense shows A and B: close the game and open scripts\.data\Scout.json in Notepad.
+    If the file isn't there, make it with exactly this in it:  {"prompts":"playstation"}
+    If it is there and says "prompts", change what follows to "playstation". If it has no "prompts", add
+    "prompts":"playstation",  right after the first {
+
+UPDATE
+  Close the game and copy the new files over the old ones. Your locations stay.
+  To be safe, first copy Scout.json and ScoutBackup.json from scripts\.data somewhere else.
+
+REMOVE
+  Close the game and delete these six files:
+    scripts\Scout.luau
+    scripts\ScoutBackup.luau
+    scripts\lib\scout_areas.luau
+    scripts\Scout\icon.png
+    scripts\Scout\glyphs.png
+    mods\SandboxMode\mods\ScoutSandbox.asi
+  Your locations are in scripts\.data\Scout.json and ScoutBackup.json. Delete those too if you don't want them.
+
+IF IT DOESN'T SHOW UP
+  Open vise.log in the runner's folder and look for lines with "Scout:".
+  "off: this is not a Sandbox Mode session" means Sandbox wasn't picked, or ScoutSandbox.asi isn't in its place.
+
+ABOUT ScoutSandbox.asi
+  A 1.5 KB file that only tells Scout that this is a sandbox session. It isn't signed, so an antivirus may ask about it.
+  tools\make_marker.py in the source builds it and explains every instruction. SHA256SUMS.txt has its checksum.
+
+LICENCE
+  GPL-3.0-only, in LICENSE.txt. The source is in the project's public repository, under the tag of this version.
+  THIRD-PARTY-NOTICES.txt covers scout_areas.luau.
+
+Unofficial and free. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
